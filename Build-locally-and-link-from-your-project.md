@@ -1,6 +1,6 @@
 #### Before start
 
-This project link against `libjingle_peerconnection` with [CocoaPods](https://cocoapods.org), if you don't have Pods installed, please follow this guide before start: [Getting started with CocoaPods](https://guides.cocoapods.org/using/getting-started.html).
+This project link against `WebRTC` with [CocoaPods](https://cocoapods.org), if you don't have Pods installed, please follow this guide before start: [Getting started with CocoaPods](https://guides.cocoapods.org/using/getting-started.html).
 
 #### Clone this repo
 ```bash
