@@ -37,3 +37,13 @@ ${SRCROOT}/../ErizoClient/rtc
 ```
 
 If not, just point to the directory where ErizoClient is.
+
+## Troubleshoot
+
+* ErizoClient not compiling.
+Select `ErizoClient` target and press Run, if it fails, go to Settings -> Build Phases -> Link Binary With Libraries and ensure there are not items there, just leave the list empty.
+Press compile again and it should succeed.
+
+* ECIExampleLicode not compiling.
+Select `ECIExampleLicode` target and press Run, if it fails, go to Settings -> Build Phases -> Link Binary With Libraries and ensure there is only `libErizoClient.a` and `libcucore.dylib` listed there.
+Press compile again and it should succeed.
