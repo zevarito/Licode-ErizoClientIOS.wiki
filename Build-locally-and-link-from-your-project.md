@@ -1,7 +1,3 @@
-#### Before start
-
-This project link against `WebRTC` with [CocoaPods](https://cocoapods.org), if you don't have Pods installed, please follow this guide before start: [Getting started with CocoaPods](https://guides.cocoapods.org/using/getting-started.html).
-
 #### Clone this repo
 ```bash
 git clone git@github.com:zevarito/ErizoClientIOS.git
